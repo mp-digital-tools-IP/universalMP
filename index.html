@@ -1,7 +1,7 @@
-<!doctype html><html lang="ru"><head><meta name="description" content="Прогулка по Стрелке в Нижнем Новгороде. Студенческие проекты, игры и направления Московского Политеха."><link rel="icon" href="fonts/mosp.svg">
+<!doctype html><html lang="ru"><head><meta name="application-version" content="4.0"><meta name="description" content="Прогулка по Стрелке в Нижнем Новгороде. Студенческие проекты, игры и направления Московского Политеха."><link rel="icon" href="fonts/mosp.svg">
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#14151b"><title>Московский Политех в твоём городе · Стрелка</title>
-<link rel="stylesheet" href="fonts/inter.css"><link rel="stylesheet" href="ui.css">
+<link rel="stylesheet" href="fonts/inter.css"><link rel="stylesheet" href="ui.css?v=4.0">
 </head><body>
 <canvas id="view" aria-label="Прогулка по Стрелке" tabindex="0"></canvas>
 <main id="hud" hidden>
@@ -17,10 +17,10 @@
 <div class="hint" id="instructions">Нажмите на метку или на землю · Тяните мышью для обзора</div>
 <button class="cta" data-a="visit:route" id="routebtn">Мой маршрут ↗</button></div>
 </main>
-<div id="intro"><video muted playsinline preload="auto" id="arrival" poster="media/stand.jpg" src="media/arrival.mp4"></video><div class="title"><img src="fonts/mosp.svg" alt="Московский Политех"><h1>Нижний Новгород</h1><p>Стрелка &nbsp; / &nbsp; Пакгаузы</p></div><button data-a="skip" id="skip">К стенду &nbsp; ⟶</button><div id="load">Подготовка площадки</div><div class="line"></div></div>
+<div id="intro"><video muted playsinline preload="auto" id="arrival" poster="media/stand.jpg?v=4.0" src="media/arrival.mp4?v=4.0"></video><div class="title"><img src="fonts/mosp.svg" alt="Московский Политех"><h1>Нижний Новгород</h1><p>Стрелка &nbsp; / &nbsp; Пакгаузы</p></div><button data-a="skip" id="skip">К стенду &nbsp; ⟶</button><div id="load">Подготовка площадки</div><div class="line"></div></div>
 <div id="screen" hidden></div><div id="autobar" hidden><span></span><button data-a="endtour">Взять управление</button></div>
 <div id="toast" role="status" hidden></div>
-<div id="oops" hidden><h2>Открыть видеопрогулку</h2><p>Браузер не смог запустить интерактивную сцену. Откройте видеоверсию или включите аппаратное ускорение в настройках браузера.</p><a class="cta" href="media/walk.mp4">Смотреть показ</a></div>
+<div id="oops" hidden><h2>Открыть видеопрогулку</h2><p>Браузер не смог запустить интерактивную сцену. Откройте видеоверсию или включите аппаратное ускорение в настройках браузера.</p><a class="cta" href="media/walk.mp4?v=4.0">Смотреть показ</a></div>
 <script>window.problem=function(){document.querySelector('#oops').hidden=false;for(let el of document.querySelectorAll('#intro,#screen,#hud,#autobar,.demoCaption'))el.hidden=true;for(let v of document.querySelectorAll('video,audio'))v.pause()};window.addEventListener('error',function(e){if(!window.stage&&e.message)problem()});</script>
-<script defer src="strelka.js" onerror="problem()"></script>
+<script defer src="strelka.js?v=4.0" onerror="problem()"></script>
 </body></html>
