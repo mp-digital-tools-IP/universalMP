@@ -25,10 +25,12 @@ https://mospolytech.ru/obuchauschimsya/proektnaya-deyatelnost/news/emp-electric-
 • Звуковая дорожка прогулки и сигналы интерфейса синтезированы специально для проекта.
 
 Сторонние материалы и инструменты
-“Casual People” by vinish.dev, CC BY 4.0
-https://vinish.dev/free-3d-models/casual-people/
-https://creativecommons.org/licenses/by/4.0/
-Исходные модели адаптированы для сцены. Изменены масштаб, позы, окраска одежды, управление анимацией и добавлены бейджи. Перечень авторских обозначений и условия приведены в fonts/people-CREDITS.txt и fonts/people-LICENSE.txt. Та же атрибуция относится к прологу и видеоверсии.
+Персонажи и исходные анимации — Microsoft Rocketbox Avatar Library (MIT, © 2020 Microsoft).
+https://github.com/microsoft/Microsoft-Rocketbox
+Конвертация в GLB — Avatar Studio, Rohit Biradar. https://github.com/memoriesrohit/avatar-studio
+Для сцены адаптированы анимация, скелеты, материалы, движения у стола и контакты персонажей. Условия и атрибуция также относятся к прологу и видео. См. fonts/people-CREDITS.txt и fonts/people-LICENSE.txt.
+Дополнительный симулятор — точная автономная копия https://mp-digital-tools-ip.github.io/drive_test/ с исходными сведениями об авторах. Встроенный заезд FDR12 использует отдельную учебную модель с условными параметрами.
+Архитектурные ориентиры — https://irgsno.ru/strelka/realizaciya. Территория показана в авторской интерпретации.
 
 Poly Haven, CC0. Для освещения и покрытия использованы Rosendal Park Sunset Pure Sky и Pavement 02
 https://polyhaven.com/a/rosendal_park_sunset_puresky
