@@ -638,3 +638,11 @@ button.deskbook:hover{background:#ffcad8;color:#8e0a27}
  .pit .partList:has(.runPeaks:not([hidden])) .benchRead>div{padding:3px 4px}
  .pit .partList:has(.runPeaks:not([hidden])) p{font-size:11px}
 }
+.pit.motorRide .wheelStrokes,.pit.motorRide .liveCut{display:none}
+.motorRide .instrument{flex-basis:32%}
+.motorRide .benchRead strong{white-space:nowrap}
+@media(max-width:500px){
+ .motorRide .pitTitle button:first-child[data-open],.motorRide .pitTitle>button:first-child{font-size:0}
+ .motorRide .pitTitle>button:first-child:after{content:"← Назад";font-size:11px}
+ .motorRide.onBench .pitTitle .labSwitch button{padding-inline:7px}
+}
