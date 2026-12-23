@@ -397,3 +397,244 @@ button.deskbook:hover{background:#ffcad8;color:#8e0a27}
 .testDrive>header span{font-size:12px;color:#aab8cf;margin-left:auto}
 .testDrive iframe{display:block;width:100%;border:0;flex:1 1 0;min-height:0;background:#eef3f6}
 @media(max-width:415px){.testDrive>header span{display:none}}
+
+/* The same canvas moves from the test track to a light inspection table. */
+.raceChoices [data-a="drive:workshop"]{flex-basis:100%}
+.pitTitle .labSwitch{display:flex;padding:3px;border-radius:12px;background:#0e1321;margin:auto;gap:3px}
+.pit .labSwitch button{font-size:14px;padding:7px 21px;min-height:36px;border:0;border-radius:9px;color:#c7cfdf;background:transparent}
+.pit .labSwitch button[aria-pressed=true]{color:#fff;background:#e61947}
+.pit .labSwitch button:hover:not([aria-pressed=true]){background:#242d44}
+.pitTitle strong{letter-spacing:-.03em;margin:0;font-size:19px}
+#gateMessage,.liveCut{position:absolute;bottom:15px;left:50%;transform:translateX(-50%);border-radius:8px;white-space:nowrap;pointer-events:none}
+#gateMessage{color:#0b2932;font-weight:720;background:#66f3d9;bottom:20%;padding:7px 14px}
+#gateMessage.missed{background:#ffbf89}
+.liveCut{display:none;background:#152034eb;color:#fff;font-size:11px;width:min(311px,70%);padding:7px 10px;z-index:1}
+.liveCut>div{display:flex;justify-content:space-between;line-height:1.1}
+.liveCut span{color:#7bffe2}
+.liveCut svg{display:block;width:100%;height:42px}
+.onBench.bumpPlay .liveCut{display:block;left:12px;bottom:10px;transform:none;width:min(265px,42%)}
+.onBench.bumpPlay .benchTip{display:none}
+.pit.liveRig .liveCut{display:block}
+.explodedLayer,.benchDeck,.partList,.onBench :is(.hudDrive,.pitModes,#checkered,.barDrive,.shock,.driveDeck,#pauseRun,#restart,#gateMessage){display:none}
+#screen .pit.onBench{--ink:#172238;--note:#52617a;--red:#cd143b;--stroke:#dbe1ec;--sheet:#f8fafc;background:#131a2c;grid-template-columns:minmax(0,1fr) clamp(294px,26vw,347px);grid-template-areas:'hd hd' 'track gauge' 'deck deck';gap:11px;padding:13px}
+.onBench .pitTitle .labSwitch{margin:0 0 0 auto}
+.onBench #circuit{cursor:grab;touch-action:none;background:#e0e6f0;user-select:none;-webkit-user-select:none}
+.onBench #circuit:active{cursor:grabbing}
+.pit.onBench :is(.explodedLayer,.benchDeck,.partList){color:var(--ink)}
+.onBench .explodedLayer{display:block;position:absolute;inset:0;pointer-events:none}
+.onBench #labPins,.onBench #labPins svg{width:100%;height:100%;position:absolute;inset:0;overflow:hidden}
+#labPins path{fill:none;stroke:#334358;stroke-width:1.35px;filter:drop-shadow(0 1px 1px #fffd)}
+.onBench .explodedLayer button{pointer-events:auto;background:#fff;color:var(--ink);box-shadow:0 3px 11px #2342671f}
+.pit .explodedLayer .nodePin,.pit .explodedLayer #socket{position:absolute;border-radius:50%;border:2px solid #fff;width:35px;height:35px;min-height:0;padding:0;transform:translate(-50%,-50%);background:var(--ink);color:#fff;box-shadow:0 2px 6px #1423374d;font-size:15px;touch-action:none}
+.pit .explodedLayer .nodePin[aria-pressed=true],.pit .explodedLayer .nodePin:hover,.pit .explodedLayer .nodePin.next{background:var(--hot);color:white;z-index:3;box-shadow:0 0 0 5px #ed184828,0 2px 5px #140b2899}
+.pit .explodedLayer #socket{background:#b4ffed;color:#003d41;font-size:23px;border:2px dashed #006c71;width:43px;height:43px}
+.pit .explodedLayer #socket.aim{background:#05eaba;transform:translate(-50%,-50%) scale(1.35)}
+.benchKicker,.benchTip,.viewTools{position:absolute;left:17px;font-size:12px;font-weight:560}
+.benchKicker{top:15px;color:#3b4e6a;letter-spacing:.11em;font-weight:750;text-transform:uppercase}
+.benchTip{bottom:20px;max-width:60%;color:#374355}
+.viewTools{bottom:12px;right:12px;left:auto;display:flex;gap:4px}
+.pit .viewTools button{font-size:19px;padding:6px;min-width:40px;border-radius:9px;min-height:40px}
+.pit .viewTools #squareView{font-size:12px;padding:7px 11px}
+.pit .partList,.pit .benchDeck{font-size:14px;min-width:0;background:var(--sheet);border-radius:15px}
+.onBench .partList{grid-area:gauge;display:flex;padding:clamp(12px,1.3vw,20px);gap:clamp(8px,1.8vh,19px);flex-direction:column;overflow:auto;min-height:0}
+.benchCaption{font-weight:770;font-size:17px;line-height:1.16;letter-spacing:-.035em}
+.pit .partButtons{display:grid;min-height:0;flex:auto;grid-template-rows:repeat(7,minmax(32px,1fr));gap:3px;flex-shrink:0}
+.pit .partButtons button{justify-content:flex-start;min-height:0;text-align:left;background:transparent;border:none;border-bottom:1px solid var(--stroke);border-radius:0;color:var(--ink);padding:4px 11px;font-size:14px;line-height:1.11;gap:12px}
+.partButtons button i{font-size:12px;color:#6b7891;font-style:normal;font-weight:670;font-variant-numeric:tabular-nums}
+.partButtons button b{display:none}.partButtons button.fitted b{display:block;color:#008675;margin-left:auto}
+.pit .partButtons button[aria-pressed=true]{background:#fce4e9;color:#b31036;border-radius:8px;border-color:transparent}
+.pit .partButtons button[aria-pressed=true] i{color:inherit}
+.pit .partButtons button:hover:not([aria-pressed=true]){background:#e8edf5;border-radius:8px}
+.partList article>div{display:flex;gap:4px;justify-content:space-between;align-items:center}
+.partList h3{font-size:clamp(17px,1.46vw,23px)}
+.partList p{font-size:14px;color:#3a465e;line-height:1.42;margin-top:8px;min-height:5.7em}
+.pit .partList #solo{background:#e1e8f3;color:#193765;font-size:12px;padding:6px 9px;min-height:32px;flex-shrink:0}
+.pit .partList #solo[aria-pressed=true]{background:#163450;color:white}
+.buildStatus,.benchRead,.jounce,.susp .buildControls,.susp .splitLabel output,.pit:not(.assembling) #placeUnit,.assembling :is(.splitLabel,#explode){display:none}
+.assembling .buildStatus,.susp .benchRead{display:flex}
+.buildStatus{color:#10497e;font-size:14px;font-weight:650}
+.benchRead{gap:7px;line-height:1.28}
+.benchRead>div{background:#e4ebf3;color:#495976;padding:9px 10px;border-radius:9px;flex:1;font-size:12px;white-space:nowrap}
+.benchRead strong{display:block;color:#17233b;font-size:21px;font-weight:720;letter-spacing:-.05em}
+.benchRead div+div strong{color:var(--red)}
+.onBench .benchDeck{display:flex;align-items:center;grid-area:deck;gap:12px 25px;flex-wrap:wrap;padding:13px 18px}
+.benchDeck label,.buildControls,.susp .jounce{display:flex;gap:8px;align-items:center}
+.benchDeck label span{font-size:13px;font-weight:640;flex-shrink:0}
+.benchDeck .splitLabel,.jounce,.jounce label{flex:1}
+.benchDeck .splitLabel output{width:47px;font-weight:700;color:var(--red);font-size:14px}
+.benchDeck input{accent-color:var(--red);width:auto;min-width:48px;flex:1;height:32px;margin:0;touch-action:none;cursor:pointer}
+.pit .benchDeck button{color:#fff;background:#24344f;white-space:nowrap;min-height:42px}
+.pit .benchDeck button:hover{background:#354a70}
+.pit .benchDeck :is(#builder,#bump,#placeUnit){background:var(--hot)}
+.pit .benchDeck :is(#builder,#bump,#placeUnit):hover{background:#b80b36}
+.assembling .benchDeck #builder{background:#323e55}
+.assembling .buildControls{width:100%;justify-content:space-between}
+.susp .benchDeck .splitLabel{max-width:34%}
+#benchNote{color:var(--note);flex-basis:100%;font-size:12px}
+@media(min-width:851px) and (max-height:730px){
+ .onBench .partList{gap:8px;padding:11px 15px}
+ .partList p{margin-top:5px;min-height:4.15em;font-size:13px}
+ .onBench .benchDeck{padding:9px 15px;gap:3px 15px}
+ .benchRead>div{padding:5px 8px}
+}
+@media(max-width:1030px){
+ .pit .labSwitch button{padding:7px 10px;font-size:13px}
+ .pitTitle strong{font-size:16px}
+ .pit .benchDeck button{font-size:12px;padding:7px 9px}
+ .onBench .benchDeck{gap:6px 13px;padding:9px 12px}
+ .pit .driveRow button{padding:7px 9px}
+ .benchTip{display:none}
+}
+@media(max-width:850px) and (orientation:portrait){
+ #screen.driving{padding:0}
+ #screen .pit.onBench{width:100vw;max-height:100dvh;height:100dvh;grid-template-columns:100%;grid-template-rows:auto minmax(145px,1fr) auto auto;grid-template-areas:'hd' 'track' 'gauge' 'deck';gap:6px;padding:calc(6px + env(safe-area-inset-top)) 7px calc(7px + env(safe-area-inset-bottom));border-radius:0}
+ .onBench .partList{padding:10px 12px;gap:8px;overflow:visible}
+ .partList p{font-size:13px;margin-top:3px;min-height:4.1em;line-height:1.35}
+ .partList h3{font-size:18px}
+ .benchCaption{display:none}
+ .pit .partButtons{display:flex;gap:5px;justify-content:space-between}
+ .pit .partButtons button{width:12.5%;height:37px;justify-content:center;min-height:36px;gap:0;background:#e6ebf2;border-radius:7px;border:0}
+ .pit .partButtons button i{font-size:14px;color:inherit}
+ .pit .partButtons button.fitted{color:#007165;background:#c7f5ea}
+ .pit .partButtons span,.partButtons button.fitted b{display:none}
+ .benchRead>div{display:flex;align-items:center;justify-content:space-between;padding:6px;gap:3px;font-size:10px}
+ .benchRead strong{font-size:16px}
+ .onBench .benchDeck{gap:4px 10px;padding:6px 11px 8px}
+ .benchDeck .splitLabel,.buildControls,.susp .jounce{flex-basis:100%}
+ .benchDeck .splitLabel,.susp .benchDeck .splitLabel{max-width:none}
+ .benchDeck button,.buildControls button{flex:1}
+ .jounce{flex-wrap:wrap;gap:5px}
+ .jounce label{flex-basis:100%}
+ .benchDeck label span{font-size:12px}
+ #benchNote{font-size:10px;line-height:1.25}
+ .benchKicker{top:9px;left:10px;font-size:10px}
+ .viewTools{bottom:7px;right:7px}
+ .pit .viewTools button{min-width:35px;min-height:35px}
+ .pit .explodedLayer .nodePin{width:30px;height:30px;font-size:13px}
+ .pit .driveRow button{padding:6px 4px;font-size:11px}
+}
+@media(max-width:740px),(max-height:520px){
+ .pit .pitTitle strong{display:none}
+ .pitTitle{gap:4px}
+ .pit .pitTitle button{font-size:11px;padding:5px 7px}
+ .pit .labSwitch{padding:2px;gap:1px}
+ .pit .labSwitch button{padding:6px;min-height:33px}
+ .onBench .pitTitle .labSwitch button{font-size:12px;padding:6px 12px;min-height:37px}
+ .pit:not(.onBench) .pitTitle [data-work="2"]{display:none}
+ .pit:not(.onBench) .pitTitle [data-work="0"]{font-size:0}
+ .pit:not(.onBench) .pitTitle [data-work="0"]:after{content:"Разбор";font-size:11px}
+}
+@media(max-width:410px) and (orientation:portrait){
+ .pit .pitTitle button{padding:5px;font-size:10.5px}
+ .pit .labSwitch button{padding:5px}
+ .pit .tipDrive{font-size:10px}
+}
+@media(max-height:705px) and (orientation:portrait){
+ .onBench .partList{gap:4px;padding:6px 10px}
+ .pit .partButtons button{min-height:33px;height:33px}
+ .partList p{font-size:12px;min-height:4.05em}
+ .onBench .benchDeck{gap:2px}
+ .benchDeck input{height:27px}
+ .pit .benchDeck button{min-height:36px}
+}
+@media(max-height:570px) and (orientation:landscape),(min-width:741px) and (max-width:850px) and (orientation:landscape){
+ #screen.driving{padding:0}
+ #screen .pit.onBench{height:100dvh;max-height:100dvh;width:100vw;grid-template-columns:minmax(0,1fr) 31%;gap:5px;padding:4px max(5px,env(safe-area-inset-left));border-radius:0}
+ .benchCaption,#benchNote,.benchKicker,.benchTip{display:none}
+ .pit .partButtons{display:flex;gap:3px;flex-wrap:nowrap;flex:none;min-height:31px;justify-content:space-between}
+ .pit .partButtons button{padding:2px;flex:1;justify-content:center;min-height:30px;background:#e5eaf2;border-radius:5px;border:none}
+ .pit .partButtons span,.partButtons button.fitted b{display:none}
+ .pit .partButtons i{color:inherit;font-size:11px}
+ .pit .partButtons .fitted i{color:#108460}
+ .partList h3{font-size:15px}
+ .partList p{font-size:12px;min-height:3em;line-height:1.27;margin-top:4px}
+ .pit .partList{padding:9px;gap:7px}
+ .pit .partList #solo{padding:3px 5px;font-size:10px;min-height:29px}
+ .benchRead>div{font-size:10px;padding:4px}
+ .benchRead strong{font-size:15px}
+ .pit .explodedLayer .nodePin{width:28px;height:28px;font-size:12px}
+ .pit .benchDeck{padding:4px 8px;gap:8px}
+ .benchDeck label span{font-size:11px}
+ .pit .benchDeck button{font-size:11px;min-height:36px;padding:5px}
+ .viewTools{right:7px;bottom:7px}
+ .pit .viewTools button{min-width:31px;min-height:31px}
+ .susp .benchDeck .splitLabel{max-width:25%}
+ .pit .liveCut,.onBench.bumpPlay .liveCut{font-size:9px;bottom:6px;padding:4px 6px;max-width:164px;left:6px;transform:none}
+ .liveCut svg{height:23px}
+ .jounce label span{display:inline;max-width:52px;line-height:1.04;font-size:10px}
+ .susp .benchDeck .splitLabel{max-width:25%}
+ .pit .driveRow button{padding:5px 6px}
+}
+
+
+@media (max-width:850px) and (orientation:portrait){
+ .onBench.bumpPlay .liveCut{left:6px;bottom:6px;width:calc(100% - 12px)}
+ .bumpPlay .viewTools{display:none}
+ .onBench.bumpPlay .liveCut svg{height:28px}
+ .onBench.bumpPlay .liveCut>div{font-size:10px}
+ .onBench.bumpPlay .liveCut{max-width:340px}
+}
+@media (max-width:364px){
+ .pit .jounce button{padding:5px;font-size:11px}
+ .onBench .pitTitle .labSwitch button{padding:6px 8px}
+ .benchRead>div{font-size:9.5px}
+ .benchRead strong{font-size:14px}
+ .onBench .partList{overflow:auto}
+}
+@media (max-width:640px) and (orientation:landscape){
+ .susp .jounce button,.susp .benchDeck label span{font-size:10px}
+ .susp .benchDeck .splitLabel{max-width:22%}
+ .susp .benchDeck label{gap:4px}
+ .susp .benchDeck label span{max-width:62px;white-space:normal}
+ .susp .benchDeck input{min-width:36px}
+ .pit .driveRow button{padding:4px 3px}
+ .pit .benchDeck button{padding:3px 4px}
+ .pit .partList{padding:6px}
+ .pit .partList button{padding:2px}
+}
+@media(max-height:600px) and (orientation:portrait){
+ .onBench .partList p{font-size:11.5px;line-height:1.25}
+ .benchKicker{display:none}
+ .pit .partList h3{font-size:16px}
+ .pit .viewTools button{min-width:32px;min-height:32px}
+ .pit .explodedLayer .nodePin{width:26px;height:26px;font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.pit,.pit button{animation:none;transition:none}}
+.onBench #circuit:focus-visible{outline:2px solid #7ae9ff;outline-offset:1px}
+.pulseHint{position:absolute;background:#152034eb;padding:8px 12px;border-radius:8px;top:11px;left:50%;transform:translateX(-50%);color:white;white-space:nowrap;font-size:13px;font-weight:600}
+.bumpPlay .benchKicker{display:none}
+.runPeaks>div{display:flex;justify-content:space-between;font-size:12px;line-height:1.25;color:#496077;gap:6px}
+.runPeaks>div:first-child{margin-bottom:5px;font-weight:650;color:#243456}
+.runPeaks>div:first-child span{font-weight:500}
+.runPeaks>div>div{display:flex;flex-direction:column;flex:1}
+.runPeaks b{color:var(--ink);font-size:14px}
+.runPeaks i{height:4px;background:#627b94;border-radius:9px;margin-top:3px}
+.runPeaks .chosen i{background:var(--red)}
+.runPeaks .chosen b{color:var(--red)}
+.pit .partList:has(.runPeaks:not([hidden])){gap:9px}
+@media(min-width:851px) and (max-height:780px){
+ .pit .partList:has(.runPeaks:not([hidden])){gap:5px;padding:12px}
+ .partList:has(.runPeaks:not([hidden])) p{font-size:13px;margin-top:4px;min-height:0}
+ .partList:has(.runPeaks:not([hidden])) .partButtons{grid-template-rows:repeat(7,minmax(28px,1fr))}
+ .partList:has(.runPeaks:not([hidden])) .benchRead>div{padding:5px 8px}
+}
+@media(max-width:850px),(max-height:640px){
+ .pit .partList:has(.runPeaks:not([hidden])){gap:5px}
+ .partList:has(.runPeaks:not([hidden])) p{min-height:0}
+ .pulseHint{font-size:11px;max-width:96%;padding:6px;top:6px}
+ .runPeaks>div{font-size:10px}
+ .runPeaks>div:first-child{margin-bottom:3px}
+ .runPeaks b{font-size:11px}
+ .runPeaks>div>div{display:grid;grid-template-columns:1fr auto;align-items:center;gap:1px}
+ .runPeaks i{grid-column:span 2;margin-top:1px}
+}
+@media(max-height:650px) and (orientation:portrait){
+ .onBench .benchDeck #benchNote{display:none}
+ .onBench.bumpPlay .liveCut svg{height:20px}
+ .onBench.bumpPlay .liveCut{padding:4px 7px}
+}
+@media(max-height:480px) and (orientation:landscape){
+ .pit .runPeaks>div>div{display:flex}
+ .pit .partList:has(.runPeaks:not([hidden])) .benchRead>div{padding:3px 4px}
+ .pit .partList:has(.runPeaks:not([hidden])) p{font-size:11px}
+}
